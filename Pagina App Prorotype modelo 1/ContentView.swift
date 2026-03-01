@@ -1,0 +1,24 @@
+//
+//  ContentView.swift
+//  Pagina App Prorotype modelo 1
+//
+//  Created by Tomás Elosua Cajigas on 2026-03-01.
+//
+
+import SwiftUI
+
+struct ContentView: View {
+    var body: some View {
+        VStack {
+            Image(systemName: "globe")
+                .imageScale(.large)
+                .foregroundStyle(.tint)
+            Text("Hello, world!")
+        }
+        .padding()
+    }
+}
+
+#Preview {
+    ContentView()
+}
